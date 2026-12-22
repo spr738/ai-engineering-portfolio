@@ -1,0 +1,8 @@
+$ python evaluate.py
+{
+  "tp": 1,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.5,
+  "recall": 1.0
+}

@@ -1,0 +1,27 @@
+name: Portfolio tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project:
+          - enterprise-knowledge-rag
+          - business-workflow-ai-agent
+          - intelligent-invoice-processing
+          - industrial-predictive-maintenance-ml
+          - manufacturing-defect-detection
+          - multilingual-speech-assistant
+          - personalized-recommendation-engine
+          - domain-llm-lora-finetuning
+          - demand-forecasting-system
+          - end-to-end-mlops-platform
+    defaults:
+      run:
+        working-directory: projects/${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -v

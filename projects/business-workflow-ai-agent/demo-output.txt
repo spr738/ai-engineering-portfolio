@@ -1,0 +1,42 @@
+$ python agent.py --approve
+{
+  "steps": [
+    {
+      "tool": "validate",
+      "result": {
+        "records": 2
+      }
+    },
+    {
+      "tool": "summarize",
+      "result": {
+        "count": 2,
+        "total": 1700
+      }
+    },
+    {
+      "tool": "flag_over_limit",
+      "result": [
+        "E2"
+      ]
+    },
+    {
+      "tool": "prepare_report",
+      "result": {
+        "count": 2,
+        "total": 1700,
+        "over_limit": [
+          "E2"
+        ]
+      }
+    }
+  ],
+  "status": "complete",
+  "report": {
+    "count": 2,
+    "total": 1700,
+    "over_limit": [
+      "E2"
+    ]
+  }
+}

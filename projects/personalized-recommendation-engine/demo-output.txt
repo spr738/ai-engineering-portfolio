@@ -1,0 +1,6 @@
+$ python recommend.py
+{
+  "users": 3,
+  "recall_at_k": 1.0,
+  "ndcg_at_k": 1.0
+}

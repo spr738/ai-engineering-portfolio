@@ -1,0 +1,8 @@
+$ python speech.py
+{
+  "demo_wer": 0.25,
+  "actions": [
+    "Action: review the report.",
+    "The team will meet Friday."
+  ]
+}

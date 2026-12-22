@@ -1,0 +1,7 @@
+$ python forecast.py
+{
+  "points": 12,
+  "mae": 0.7089685468072421,
+  "seasonal_naive_mae": 2.5,
+  "next": 32.532410918081226
+}
