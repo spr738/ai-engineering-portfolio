@@ -22,3 +22,7 @@ Open its directory under `projects/`, follow its README and run `python -m unitt
 All ten offline test suites passed locally. The examples use synthetic data. Optional LLM APIs, semantic embeddings, OCR, speech models, YOLO, LoRA training, MLflow and Docker require additional dependencies and were not validated in the offline tests. Review the individual limitations before using real data.
 
 The maintenance lab is also available in the [existing industrial project](https://github.com/spr738/industrial-predictive-maintenance/tree/main/ai-intern-ml-lab).
+
+## Publish separate repositories
+
+The optional `publish-repositories.ps1` script creates one public repository per project using the GitHub CLI. It requires PowerShell and `gh` installed. Sign in as `spr738` with `gh auth login`, then run `./publish-repositories.ps1` from the repository root. Existing repositories are skipped. If creation is rate-limited or an upload fails, stop and inspect the affected repository before retrying.
